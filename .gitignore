@@ -1,0 +1,22 @@
+# Python/local environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local caches
+.matplotlib/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local logs and temporary files
+*.log
+*.tmp
+
+# Local Codex/project-planning skills
+skills/
+
+# EzPC is maintained as a separate fork/submodule candidate.
+# Add it as a real submodule only after the referenced EzPC and SEAL commits
+# have been pushed to accessible remotes.
+third_party/EzPC/
