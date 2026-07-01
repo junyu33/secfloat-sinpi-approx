@@ -1,0 +1,3 @@
+| method | degree | segments | coefficient_source | max_abs_error | runtime_seconds_mean | secure_proxy_cost | mean_abs_error | p95_abs_error | p99_abs_error | max_relative_error_with_eps | mean_relative_error_with_eps | multiplication_count_proxy | addition_count_proxy | coefficient_table_size | selection_linear_proxy | selection_index_bits | sample_count | runtime_repeats | domain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SecFloatCurrent | 5 | 43 | EzPCHardcoded | 2.74740160e-08 | 8.66278748e-02 | mul=3; add=2; coeffs=129; segments=43; index_bits=6 | 1.12250155e-08 | 2.41399462e-08 | 2.61477635e-08 | 1.41664007e-07 | 1.89206169e-08 | 3 | 2 | 129 | 43 | 6 | 100001 | 15 | [0, 0.5] |

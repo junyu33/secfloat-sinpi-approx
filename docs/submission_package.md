@@ -3,7 +3,7 @@
 This project targets the course report:
 
 ```text
-面向安全浮点计算的初等函数近似方法比较：以 SecFloat 中的 sin 计算为例
+面向安全浮点计算的初等函数近似方法比较：以 SecFloat 中的 sinpi 计算为例
 ```
 
 ## Files to Submit
