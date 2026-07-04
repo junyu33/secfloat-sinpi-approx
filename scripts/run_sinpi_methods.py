@@ -16,12 +16,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
-from run_secfloat_control import SecFloatSinpiCore, format_float, percentile
+from run_secfloat_control import format_float, percentile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT_CSV = ROOT / "results/tables/sinpi_method_metrics.csv"
-OUT_MD = ROOT / "results/tables/sinpi_method_metrics.md"
+OUT_CSV = ROOT / "results/tables/taylor_metrics.csv"
+OUT_MD = ROOT / "results/tables/taylor_metrics.md"
 
 SAMPLE_COUNT = 100_001
 RUNTIME_REPEATS = 15
@@ -42,24 +42,6 @@ class Method(Protocol):
 
     def __call__(self, x: float) -> float:
         ...
-
-
-@dataclass(frozen=True)
-class SecFloatCurrentMethod:
-    core: SecFloatSinpiCore
-
-    name: str = "SecFloatCurrent"
-    degree: int = 5
-    segments: int = 43
-    coefficient_source: str = "EzPCHardcoded"
-    multiplication_count_proxy: int = 3
-    addition_count_proxy: int = 2
-    coefficient_table_size: int = 129
-    selection_linear_proxy: int = 43
-    selection_index_bits: int = 6
-
-    def __call__(self, x: float) -> float:
-        return self.core(x)
 
 
 @dataclass(frozen=True)
@@ -189,7 +171,6 @@ def main() -> None:
     xs = [0.5 * i / (SAMPLE_COUNT - 1) for i in range(SAMPLE_COUNT)]
     refs = [math.sin(math.pi * x) for x in xs]
     methods: list[Method] = [
-        SecFloatCurrentMethod(SecFloatSinpiCore()),
         TaylorSinpiMethod(3),
         TaylorSinpiMethod(5),
         TaylorSinpiMethod(7),

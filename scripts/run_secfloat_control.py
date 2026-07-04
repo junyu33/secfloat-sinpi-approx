@@ -19,8 +19,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 COEFFS_H = ROOT / "third_party/EzPC/SCI/src/FloatingPoint/fp-math-coeffs.h"
-OUT_CSV = ROOT / "results/tables/secfloat_control_metrics.csv"
-OUT_MD = ROOT / "results/tables/secfloat_control_metrics.md"
+OUT_CSV = ROOT / "results/tables/secfloat_current_metrics.csv"
+OUT_MD = ROOT / "results/tables/secfloat_current_metrics.md"
 
 FP_INTMD_M_BITS = 27
 FP_INTMD_E_BITS = 8
