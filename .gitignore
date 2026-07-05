@@ -1,5 +1,6 @@
 # Python/local environment
 .venv/
+.venv-docx/
 __pycache__/
 *.py[cod]
 
@@ -12,6 +13,7 @@ __pycache__/
 # Local logs and temporary files
 *.log
 *.tmp
+docs/_preview/
 
 # Local Codex/project-planning skills
 skills/
